@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/images/01-hero-showcase.png?v=714ae20" alt="日常 DailyGlass 的菜单栏小圆球显示 2 件待办，展开后可以看到今天、明天和后天。由 SansanYe 制作。" width="100%">
+  <img src="docs/images/01-dailyglass.png" alt="日常 DailyGlass，Mac 菜单栏里的待办清单。把「整理今天的创作灵感」拖到明天。由 SansanYe 制作。" width="100%">
 </div>
 
 # 日常 · DailyGlass

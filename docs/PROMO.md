@@ -8,7 +8,7 @@
 
 | 画面 | 展示内容 |
 | --- | --- |
-| [01　菜单栏里的待办](images/01-hero-showcase.png) | 点一下小圆球，看今天、明天和后天 |
+| [01　菜单栏里的待办](images/01-dailyglass.png) | 从菜单栏打开面板，把今天的待办拖到明天 |
 | [02　创作与工作](images/02-two-spaces.png) | 两个空间分别记事，随时切换 |
 | [03　拖到明天](images/03-everyday-actions.png) | 给拍摄通告设置下午三点的提醒，拖动改期，完成后收起 |
 | [04　出门也能收到提醒](images/04-icloud-reminders.png) | 在 Mac 安排，用 iPhone 的「提醒事项」接收通知 |
